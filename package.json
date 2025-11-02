@@ -10,6 +10,6 @@
   "author": "Suissa",
   "license": "WTFPL",
   "dependencies": {
-    "mongoose": "^3.8.13"
+    "mongoose": "^8.19.2"
   }
 }
